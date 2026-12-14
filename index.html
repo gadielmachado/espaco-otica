@@ -426,12 +426,25 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
   .hero-title em { color: var(--gold-lt); }
   .hero-sub     { color: rgba(253,248,242,.78); font-size: 15px; max-width: 100%; margin-bottom: 24px; }
 
+  /* header: botão menor no mobile */
+  .site-header .btn {
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+
   .hero-ctas {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 10px;
   }
-  .hero-ctas .btn { justify-content: center; padding: 13px 12px; font-size: 13px; }
+  .hero-ctas .btn {
+    justify-content: center;
+    padding: 14px 12px;
+    font-size: 13px;
+    white-space: nowrap;
+    min-height: 50px;
+    align-items: center;
+  }
   .hero-ctas .btn-outline { border-color: rgba(255,255,255,.5); color: #FDF8F2; }
 
   /* esconde a etiqueta no mobile — atrapalha o texto */

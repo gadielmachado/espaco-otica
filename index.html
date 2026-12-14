@@ -398,15 +398,15 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
     flex-shrink: 0;
   }
 
-  /* degradê só no quarto inferior */
+  /* degradê creme de baixo para cima — igual ao espírito do desktop */
   .hero-veil {
     display: block;
     background: linear-gradient(
       to top,
-      rgba(26,23,18,.88) 0%,
-      rgba(26,23,18,.70) 25%,
-      rgba(26,23,18,.20) 45%,
-      rgba(26,23,18,.0)  58%
+      rgba(244,240,234,.96) 0%,
+      rgba(244,240,234,.82) 28%,
+      rgba(244,240,234,.30) 50%,
+      rgba(244,240,234,.0)  65%
     );
   }
 
@@ -418,13 +418,13 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
     padding: 0 24px 110px;
   }
 
-  /* texto claro sobre o degradê escuro */
-  .hero-badge   { color: rgba(255,255,255,.65); font-size: 11px; }
+  /* texto escuro sobre fundo creme — igual ao desktop */
+  .hero-badge   { color: var(--gold); font-size: 11px; }
   .hero-badge::before,
-  .hero-badge::after { color: var(--gold-lt); }
-  .hero-title   { color: #FDF8F2; font-size: clamp(1.9rem, 7.5vw, 2.5rem); line-height: 1.1; }
-  .hero-title em { color: var(--gold-lt); }
-  .hero-sub     { color: rgba(253,248,242,.78); font-size: 15px; max-width: 100%; margin-bottom: 24px; }
+  .hero-badge::after { color: var(--gold); }
+  .hero-title   { color: var(--ink); font-size: clamp(1.9rem, 7.5vw, 2.5rem); line-height: 1.1; }
+  .hero-title em { color: var(--gold); }
+  .hero-sub     { color: var(--ink-soft); font-size: 15px; max-width: 100%; margin-bottom: 24px; }
 
   /* header: botão menor no mobile */
   .site-header .btn {
@@ -445,7 +445,8 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
     min-height: 50px;
     align-items: center;
   }
-  .hero-ctas .btn-outline { border-color: rgba(255,255,255,.5); color: #FDF8F2; }
+  /* botão outline volta ao tom escuro — fundo agora é claro */
+  .hero-ctas .btn-outline { border-color: var(--ink); color: var(--ink); }
 
   /* esconde a etiqueta no mobile — atrapalha o texto */
   .tag-1, .tag-2, .tag-3 { display: none; }
@@ -454,19 +455,19 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
   .hero-footer {
     position: absolute;
     bottom: 0; left: 0; right: 0;
-    background: rgba(26,23,18,.55);
-    backdrop-filter: blur(12px);
-    border-top: 1px solid rgba(255,255,255,.1);
+    background: rgba(244,240,234,.88);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(26,23,18,.08);
   }
   .hero-footer-item {
     flex: 1; padding: 12px 8px; font-size: 10.5px;
-    color: rgba(253,248,242,.75);
-    border-right: 1px solid rgba(255,255,255,.1);
+    color: var(--ink-soft);
+    border-right: 1px solid rgba(26,23,18,.08);
     flex-direction: column; align-items: center;
     justify-content: center; text-align: center; gap: 5px;
   }
   .hero-footer-item:last-child { border-right: none; }
-  .hero-footer-item svg { stroke: var(--gold-lt); width: 15px; height: 15px; }
+  .hero-footer-item svg { stroke: var(--gold); width: 15px; height: 15px; }
 
   /* ── SECTION 2 ── */
   .section-cards {
